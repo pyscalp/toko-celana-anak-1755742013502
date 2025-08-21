@@ -1,0 +1,6 @@
+// public/images/placeholder-6.svg
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="300" height="200" fill="#FEF9C3"/>
+<path d="M150 0L250 100L150 200L50 100L150 0Z" fill="#0EA5E9"/>
+<circle cx="150" cy="100" r="30" fill="white"/>
+</svg>

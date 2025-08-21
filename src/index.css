@@ -1,0 +1,19 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* Custom styles for active NavLink */
+.active-link {
+  @apply text-primary-dark font-semibold border-b-2 border-primary-dark;
+}
+
+/* Basic body styles */
+body {
+  font-family: 'Inter', sans-serif;
+  @apply text-neutral-800 bg-white;
+}
+
+/* For smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
